@@ -51,9 +51,9 @@ def call(Object... varargs){
         }
     }
     Csc csc = new Csc()
-    registry_url = "https://ts-dockerhub.lsst.org"
+    registry_url = "https://rubincr.lsst.org"
     registry_credentials_id = "nexus3-lsst_jenkins"
-    image_value = "ts-dockerhub.lsst.org/conda_package_builder:latest"
+    image_value = "rubincr.lsst.org/conda_package_builder:latest"
     emails = csc.email()
     slack_ids = csc.slack_id()
     arg_str = ""
