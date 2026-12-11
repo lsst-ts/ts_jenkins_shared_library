@@ -4,12 +4,12 @@ def call(name, arch="noarch", repo="ts_recipes"){
     // Create a conda build pipeline
     Csc csc = new Csc()
     label_value = "CSC_Conda_Node || CSC_Conda_Overflow_Node"
-    image_value = "ts-dockerhub.lsst.org/conda_package_builder:latest"
-    registry_url = "https://ts-dockerhub.lsst.org"
+    image_value = "rubincr.lsst.org/conda_package_builder:latest"
+    registry_url = "https://rubincr.lsst.org"
     registry_credentials_id = "nexus3-lsst_jenkins"
     if (arch == "linux-aarch64") {
         label_value = "Arm64_2CPU"
-        image_value = "ts-dockerhub.lsst.org/conda_package_builder_aarch64:latest"
+        image_value = "rubincr.lsst.org/conda_package_builder_aarch64:latest"
     }
     work_dir = repo
     if (repo == "ts_cycle_build") {
